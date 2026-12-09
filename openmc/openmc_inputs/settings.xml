@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<settings>
+  <run_mode>eigenvalue</run_mode>
+  <particles>100000</particles>
+  <batches>150</batches>
+  <inactive>50</inactive>
+  <source type="independent" strength="1.0" particle="neutron">
+    <space type="fission">
+      <parameters>-2.54 0.0 0.0 -1.5 2.0 170.18</parameters>
+    </space>
+  </source>
+  <photon_transport>false</photon_transport>
+  <temperature_method>interpolation</temperature_method>
+  <temperature_range>293.15 923.15</temperature_range>
+</settings>

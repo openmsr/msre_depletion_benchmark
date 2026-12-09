@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" depletable="true" volume="122.327255" temperature="900">
+    <density value="0.08323677544" units="atom/b-cm"/>
+    <nuclide name="Li6" ao="1.3154112728e-05"/>
+    <nuclide name="Li7" ao="0.26308225456"/>
+    <nuclide name="Be9" ao="0.11868870336"/>
+    <nuclide name="O16" ao="5.1460816026e-05"/>
+    <nuclide name="O17" ao="1.154202465e-07"/>
+    <nuclide name="F19" ao="0.59436300658"/>
+    <nuclide name="Cr50" ao="2.1233484393e-06"/>
+    <nuclide name="Cr52" ao="4.0946661077e-05"/>
+    <nuclide name="Cr53" ao="4.6430226747e-06"/>
+    <nuclide name="Cr54" ao="1.1557466188e-06"/>
+    <nuclide name="Fe54" ao="2.8563801214e-06"/>
+    <nuclide name="Fe56" ao="4.4839059309e-05"/>
+    <nuclide name="Fe57" ao="1.035529423e-06"/>
+    <nuclide name="Fe58" ao="1.3780995624e-07"/>
+    <nuclide name="Ni58" ao="5.8624235852e-06"/>
+    <nuclide name="Ni60" ao="2.2581950694e-06"/>
+    <nuclide name="Ni61" ao="9.816217608e-08"/>
+    <nuclide name="Ni62" ao="3.1298397137e-07"/>
+    <nuclide name="Ni64" ao="7.9707790315e-08"/>
+    <nuclide name="Zr90" ao="0.010547463749"/>
+    <nuclide name="Zr91" ao="0.0023001466135"/>
+    <nuclide name="Zr92" ao="0.0035158212497"/>
+    <nuclide name="Zr94" ao="0.0035629722053"/>
+    <nuclide name="Zr96" ao="0.00057401163261"/>
+    <nuclide name="Hf174" ao="8.3824775671e-10"/>
+    <nuclide name="Hf176" ao="2.7557395002e-08"/>
+    <nuclide name="Hf177" ao="9.7446301717e-08"/>
+    <nuclide name="Hf178" ao="1.4292124252e-07"/>
+    <nuclide name="Hf179" ao="7.135584029e-08"/>
+    <nuclide name="Hf180" ao="1.8378582066e-07"/>
+    <nuclide name="U234" ao="1.0347565467e-05"/>
+    <nuclide name="U235" ao="0.0010101647022"/>
+    <nuclide name="U236" ao="4.2297732183e-06"/>
+    <nuclide name="U238" ao="0.0021692747306"/>
+  </material>
+  <material id="2" temperature="900">
+    <density value="0.092800093428" units="atom/b-cm"/>
+    <nuclide name="B10" ao="1.7687303654e-07"/>
+    <nuclide name="B11" ao="7.1193229307e-07"/>
+    <nuclide name="C13" ao="0.011077913727305499"/>
+    <nuclide name="O16" ao="1.8567438578e-06"/>
+    <nuclide name="O17" ao="6.8167517061e-10"/>
+    <nuclide name="Mg24" ao="8.5357807698e-09"/>
+    <nuclide name="Mg25" ao="1.0806153652e-09"/>
+    <nuclide name="Mg26" ao="1.1897575171e-09"/>
+    <nuclide name="Al27" ao="4.0117589478e-07"/>
+    <nuclide name="Si28" ao="5.3191133398e-07"/>
+    <nuclide name="Si29" ao="2.7021508731e-08"/>
+    <nuclide name="Si30" ao="1.7833618996e-08"/>
+    <nuclide name="S32" ao="1.7790076027e-06"/>
+    <nuclide name="S33" ao="1.4046275419e-08"/>
+    <nuclide name="S34" ao="7.9595560707e-08"/>
+    <nuclide name="S36" ao="1.8728367225e-10"/>
+    <nuclide name="Ca40" ao="4.5830590585e-09"/>
+    <nuclide name="Ca42" ao="3.0588081522e-11"/>
+    <nuclide name="Ca43" ao="6.3823663145e-12"/>
+    <nuclide name="Ca44" ao="9.8619378756e-11"/>
+    <nuclide name="Ca48" ao="8.8407592653e-12"/>
+    <nuclide name="Ti46" ao="1.1280990722e-09"/>
+    <nuclide name="Ti47" ao="1.0173402542e-09"/>
+    <nuclide name="Ti48" ao="1.0080419831e-08"/>
+    <nuclide name="Ti49" ao="7.3975951279e-10"/>
+    <nuclide name="Ti50" ao="7.0830947805e-10"/>
+    <nuclide name="V50" ao="5.3050056201e-09"/>
+    <nuclide name="V51" ao="2.1166972424e-06"/>
+    <nuclide name="Fe54" ao="2.3104795331e-09"/>
+    <nuclide name="Fe56" ao="3.6269587524e-08"/>
+    <nuclide name="Fe57" ao="8.3762294792e-10"/>
+    <nuclide name="Fe58" ao="1.1147223752e-10"/>
+    <nuclide name="C0" ao="0.9889142985226945"/>
+    <sab name="c_Graphite"/>
+  </material>
+</materials>
